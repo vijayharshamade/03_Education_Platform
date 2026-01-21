@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAcademy | Master Web Development</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CodeAcademy</div>
+        <div class="nav-links">
+            <a href="#curriculum">Curriculum</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+            <a href="#enroll" class="btn-primary">Enroll Now</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Become a Full-Stack Developer</h1>
+            <p>Master HTML, CSS, and JavaScript in 12 weeks.</p>
+            <p>Next cohort starts: <time datetime="2026-03-01">March 1, 2026</time></p>
+        </div>
+    </header>
+
+    <main class="course-container">
+        <!-- Instructor Section -->
+        <section class="instructor-section">
+            <h2>Meet Your Instructor</h2>
+            <div class="instructor-content">
+                <div class="video-container">
+                    <!-- Mandatory: Instructor video -->
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/tgbNymZ7vqY"
+                        title="Instructor Intro" allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="bio">
+                    <h3>Sarah Smith</h3>
+                    <p>Senior Engineer with 10+ years of experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Section -->
+        <section id="curriculum" class="curriculum-section">
+            <h2>Course Curriculum</h2>
+            <!-- Mandatory: Nested Lists -->
+            <ul class="module-list">
+                <li class="module-item">
+                    <h3>Module 1: Fundamentals</h3>
+                    <ul>
+                        <li>HTML5 Semantics</li>
+                        <li>CSS Box Model</li>
+                        <li>Git Version Control</li>
+                    </ul>
+                </li>
+                <li class="module-item">
+                    <h3>Module 2: Advanced CSS</h3>
+                    <ul>
+                        <li>Flexbox & Grid</li>
+                        <li>Animations</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </li>
+                <li class="module-item">
+                    <h3>Module 3: JavaScript</h3>
+                    <ul>
+                        <li>ES6+ Syntax</li>
+                        <li>DOM Manipulation</li>
+                        <li>Async Programming</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Code Sample Section -->
+        <section class="code-preview">
+            <h2>What You'll Write</h2>
+            <!-- Mandatory: Code sample -->
+            <pre><code>
+async function fetchUser(id) {
+    const response = await fetch(`/api/users/${id}`);
+    const data = await response.json();
+    return data;
+}
+            </code></pre>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing-section">
+            <h2>Plans & Pricing</h2>
+            <div class="pricing-table">
+                <div class="price-card">
+                    <h3>Basic</h3>
+                    <div class="price">$49</div>
+                    <ul>
+                        <li>Access to videos</li>
+                        <li>Community forum</li>
+                    </ul>
+                    <a href="#enroll" class="btn-outline">Select</a>
+                </div>
+                <div class="price-card featured">
+                    <h3>Pro</h3>
+                    <div class="price">$99</div>
+                    <ul>
+                        <li>All Basic features</li>
+                        <li>Code reviews</li>
+                        <li>Certificate</li>
+                    </ul>
+                    <a href="#enroll" class="btn-primary">Select</a>
+                </div>
+                <div class="price-card">
+                    <h3>Team</h3>
+                    <div class="price">$299</div>
+                    <ul>
+                        <li>5 Pro licenses</li>
+                        <li>Mentor chat</li>
+                    </ul>
+                    <a href="#enroll" class="btn-outline">Select</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <!-- Mandatory: details + summary -->
+            <details>
+                <summary>Do I need prior coding experience?</summary>
+                <p>No, this course is designed for absolute beginners.</p>
+            </details>
+            <details>
+                <summary>Is the certificate accredited?</summary>
+                <p>Yes, our certificate is recognized by top tech companies.</p>
+            </details>
+            <details>
+                <summary>Can I get a refund?</summary>
+                <p>We offer a 30-day money-back guarantee.</p>
+            </details>
+        </section>
+
+        <!-- Enrollment Form -->
+        <section id="enroll" class="enrollment-section">
+            <h2>Enroll Now</h2>
+            <!-- Mandatory: Enrollment form with validation -->
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required minlength="2">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="course-type">Select Plan</label>
+                    <select id="course-type" name="plan" required>
+                        <option value="">-- Choose a plan --</option>
+                        <option value="basic">Basic ($49)</option>
+                        <option value="pro">Pro ($99)</option>
+                        <option value="team">Team ($299)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Complete Enrollment</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CodeAcademy. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
